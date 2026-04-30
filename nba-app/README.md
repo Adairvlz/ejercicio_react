@@ -65,9 +65,13 @@ VITE_BALLDONTLIE_KEY=tu_api_key_aqui
 
 > Obtén tu API key gratuita en [balldontlie.io](https://www.balldontlie.io/).
 >
-> ⚠️ **Nunca subas tu `.env` real al repositorio** — ya está en el `.gitignore`.
+> 🔑 **Key de evaluación académica** — úsala si solo quieres correr el proyecto para calificarlo:
 >
-> ℹ️ Si no configuras la key, la app funciona con datos locales de respaldo (fallback).
+> ```env
+> VITE_BALLDONTLIE_KEY=3574b350-2708-4edd-ae2d-3769b3a1ca40
+> ```
+>
+> ℹ️ Si no configuras ninguna key, la app igual funciona con datos locales de respaldo (fallback).
 
 ### 4. Iniciar el servidor de desarrollo
 
